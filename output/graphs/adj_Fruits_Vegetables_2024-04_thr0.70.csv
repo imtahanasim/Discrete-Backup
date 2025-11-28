@@ -1,0 +1,12 @@
+Source,Target,Weight
+Bannu,Multan,0.7164089558706187
+Gujranwala,Multan,0.8145039918858217
+Gujranwala,Sukkur,0.9782090269165716
+Islamabad,Lahore,0.8749275825330967
+Khuzdar,Rawalpindi,0.8014995547383168
+Multan,Sukkur,0.7738885796826994
+Peshawar,Rawalpindi,0.7589306487727506
+Peshawar,Sialkot,0.8239484453520799
+Rawalpindi,Sargodha,0.770463674150502
+Rawalpindi,Sialkot,0.8296639542727797
+Sargodha,Sialkot,0.9755723638860502

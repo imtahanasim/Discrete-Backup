@@ -1,0 +1,14 @@
+Source,Target,Weight
+Bahawalpur,Islamabad,0.5484005845532043
+Bannu,Karachi,0.5551599847002846
+Bannu,Lahore,0.6106847643040888
+Bannu,Quetta,0.6271434860455041
+Faisalabad,Khuzdar,0.744679238052886
+Gujranwala,Hyderabad,0.5119742908905439
+Islamabad,Rawalpindi,0.5956538127619841
+Karachi,Sialkot,0.7907132177138516
+Khuzdar,Sukkur,0.6301485534856262
+Lahore,Multan,0.6450776788239369
+Lahore,Quetta,0.7981672637348063
+Larkana,Peshawar,0.7174045200454507
+Rawalpindi,Sargodha,0.6161967949565054

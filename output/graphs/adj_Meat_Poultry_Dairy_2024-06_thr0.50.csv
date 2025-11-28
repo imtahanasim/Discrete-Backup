@@ -1,0 +1,11 @@
+Source,Target,Weight
+Bannu,Sargodha,0.7630222592492064
+Bannu,Sialkot,0.524667545205651
+Faisalabad,Peshawar,0.5617009179445638
+Faisalabad,Rawalpindi,0.6593035846713247
+Hyderabad,Peshawar,0.6066775498083761
+Islamabad,Sargodha,0.7266034018219909
+Islamabad,Sialkot,0.7346170608054474
+Karachi,Larkana,0.5837747694046942
+Larkana,Sukkur,0.5624271841054921
+Sargodha,Sialkot,0.7863338151954172

@@ -1,0 +1,11 @@
+Source,Target,Weight
+Faisalabad,Quetta,0.7074496269496713
+Hyderabad,Multan,0.8340380996930108
+Hyderabad,Sukkur,0.7710523976967526
+Karachi,Khuzdar,0.9516604862434095
+Karachi,Rawalpindi,0.799120027220293
+Karachi,Sialkot,0.8922003948505416
+Khuzdar,Rawalpindi,0.8841191953380029
+Khuzdar,Sialkot,0.946939915778156
+Larkana,Quetta,0.8366127145560336
+Rawalpindi,Sialkot,0.7116057108103012

@@ -1,0 +1,14 @@
+Source,Target,Weight
+Bahawalpur,Gujranwala,0.8262723367656747
+Bahawalpur,Sukkur,0.7750106525733359
+Bannu,Hyderabad,0.840430431293168
+Faisalabad,Peshawar,0.8861874212624657
+Gujranwala,Sukkur,0.9884016054337388
+Hyderabad,Khuzdar,0.7639877756801222
+Hyderabad,Rawalpindi,0.8625839506738825
+Islamabad,Multan,0.9685493772429052
+Karachi,Larkana,0.7894160424880655
+Karachi,Sialkot,0.7766118480933459
+Khuzdar,Rawalpindi,0.9816863969592504
+Lahore,Peshawar,0.8160679443611806
+Lahore,Sialkot,0.9212682561234979

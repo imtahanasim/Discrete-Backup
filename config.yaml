@@ -1,0 +1,6 @@
+submission_root: "E:/DS Final/Submission_Package"
+analysis_output_dir: "E:/DS Final/Submission_Package/4.Analysis_Output_Archive"
+executive_visuals_dir: "E:/DS Final/Submission_Package/1.Executive_Summary_Visuals"
+reports_dir: "E:/DS Final/Submission_Package/2.Final_Report_Documents"
+default_threshold: 0.65
+fallback_thresholds: [0.65, 0.70, 0.75]

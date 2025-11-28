@@ -1,0 +1,17 @@
+Source,Target,Weight
+Bahawalpur,Bannu,0.5472147585091525
+Bahawalpur,Quetta,0.7479729243976622
+Bannu,Gujranwala,0.5994534373506969
+Bannu,Multan,0.8380353566699368
+Bannu,Rawalpindi,0.5437379080150438
+Gujranwala,Khuzdar,0.662334989802723
+Hyderabad,Khuzdar,0.604579486211096
+Hyderabad,Peshawar,0.5304406885211772
+Hyderabad,Quetta,0.5404525962598223
+Islamabad,Multan,0.5584340860310819
+Islamabad,Rawalpindi,0.6974660333428382
+Khuzdar,Quetta,0.7056254649485159
+Lahore,Peshawar,0.5442836656248546
+Multan,Rawalpindi,0.8318616624220573
+Rawalpindi,Sialkot,0.5522518764740666
+Sargodha,Sialkot,0.6697827497150636
